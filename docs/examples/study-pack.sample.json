@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0",
+  "subject": { "name": "Example subject" },
+  "class": { "title": "Format sample, not exam content", "number": 1 },
+  "topics": ["Sample topic"],
+  "notes": {
+    "quickConceptNotes": "This file shows the JSON shape. Replace it with your own notes.",
+    "oneMinuteRevision": "- One line you want to remember"
+  },
+  "facts": [
+    {
+      "title": "Sample fact",
+      "value": "42",
+      "category": "Number/Percentage",
+      "year": 2020,
+      "topic": "Sample topic",
+      "importance": "high",
+      "confidence": "normal",
+      "memoryTrick": "Forty-two is the sample number.",
+      "source": { "fileName": "sample.pdf", "page": "4-6" }
+    }
+  ],
+  "memoryTricks": [
+    {
+      "title": "Sample acronym",
+      "trickType": "acronym",
+      "mnemonic": "SAMPLE",
+      "explanation": "Each letter is a reminder you write yourself.",
+      "factTitles": ["Sample fact"],
+      "importance": "medium",
+      "topic": "Sample topic",
+      "source": { "fileName": "sample.pdf", "page": 4 }
+    }
+  ],
+  "mcqs": [
+    {
+      "question": "Which number is in the sample fact?",
+      "options": [
+        { "key": "A", "text": "41" },
+        { "key": "B", "text": "42" },
+        { "key": "C", "text": "43" },
+        { "key": "D", "text": "44" }
+      ],
+      "correctOption": "B",
+      "explanation": "The sample fact says 42. This is not an exam question.",
+      "difficulty": "easy",
+      "topic": "Sample topic",
+      "tags": ["sample"],
+      "source": { "fileName": "sample.pdf", "page": 4, "pageEnd": 6 }
+    }
+  ]
+}

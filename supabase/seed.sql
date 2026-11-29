@@ -1,0 +1,8 @@
+-- First-run subject names.
+-- The app inserts these on the first sign-in. See lib/domain/defaults.ts.
+-- Do not run INSERTs from this file. A signed-in user id does not exist until
+-- someone logs in, and the app will not add the names again after that visit.
+--
+-- Industrial Safety, Security & Pollution Control
+-- Environmental Issues, Energy & Renewable Energy
+-- Industrial Scenario & Industrial Potential
